@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Firestore Query Activity</title>
+    <style>
+      :root {
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+        color: #1a1a1a;
+        background: #f6f7f9;
+      }
+      body {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: 1.35rem;
+      }
+      section {
+        background: #fff;
+        border: 1px solid #e2e4ea;
+        border-radius: 8px;
+        padding: 1rem 1.25rem;
+        margin-bottom: 1rem;
+      }
+      button {
+        cursor: pointer;
+        padding: 0.45rem 0.9rem;
+        border-radius: 6px;
+        border: 1px solid #c5cad6;
+        background: #2563eb;
+        color: #fff;
+        font-size: 0.95rem;
+      }
+      button:hover {
+        background: #1d4ed8;
+      }
+      #task2-output h3,
+      #task1-output h3,
+      #task3-output h3 {
+        font-size: 1rem;
+        margin: 1rem 0 0.35rem;
+        color: #334155;
+      }
+      #task2-output ul {
+        margin-top: 0.25rem;
+      }
+      .note {
+        font-size: 0.9rem;
+        color: #475569;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>IS 424 — Firestore query activity</h1>
+    <p class="note">
+      Set your keys in <code>firebase-config.js</code>, enable Firestore, and serve this folder over HTTP (ES modules
+      need a server). Example:
+      <code>npx --yes serve .</code>
+      If the console asks for a composite index, open the link it prints and create the index.
+    </p>
+
+    <section>
+      <h2>Task 1 — Create / store teams</h2>
+      <p>Writes seven team documents to the <code>teams</code> collection (fixed IDs for later updates).</p>
+      <button type="button" id="btn-task1">Run Task 1</button>
+      <div id="task1-output"></div>
+    </section>
+
+    <section>
+      <h2>Task 2 — Queries (results below)</h2>
+      <button type="button" id="btn-task2">Run Task 2</button>
+      <div id="task2-output"></div>
+    </section>
+
+    <section>
+      <h2>Task 3 — Updates</h2>
+      <p>Run after Task 1 so documents exist. Updates fans, names, top scorers, and jersey colors as in the handout.</p>
+      <button type="button" id="btn-task3">Run Task 3</button>
+      <div id="task3-output"></div>
+    </section>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

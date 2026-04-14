@@ -1,0 +1,16 @@
+Canvas / README.doc (from your handout)
+---------------------------------------
+Create a short Word document named README.doc that contains the public URL of your
+GitHub repository for this activity. Upload README.doc with your other files on Canvas.
+
+GitHub
+------
+1. Initialize git in this folder, commit index.html, app.js, firebase-config.js.
+2. Create a new public repo on GitHub and push.
+3. Paste that repo URL into README.doc.
+
+Security note
+-------------
+Do NOT commit real API keys if the repo is public. For class demos, either use a
+throwaway Firebase project, keep the repo private until grades are posted, or use
+environment-based config your instructor allows.
